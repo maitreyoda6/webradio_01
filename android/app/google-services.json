@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "947116835445",
+    "project_id": "hhlsradio",
+    "storage_bucket": "hhlsradio.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947116835445:android:a5785e3f6e4c3613f9ee3c",
+        "android_client_info": {
+          "package_name": "com.hhls.radio"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "947116835445-3tga7tr4gcoff0irlub3rmklericdlkq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACmWXOjDsoilctriDFOxvb1YS08L6uAuE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "947116835445-3tga7tr4gcoff0irlub3rmklericdlkq.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "947116835445-p4ta1fpl9vda55gqv0l68fl08j6pf20b.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "radio.hhls.fr"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
